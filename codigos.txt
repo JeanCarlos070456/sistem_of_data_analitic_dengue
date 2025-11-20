@@ -1,0 +1,10 @@
+# Para a agente baixar uma venv nova:
+python -m venv .venv
+
+# Para executar a minha venv:
+
+.\.venv\Scripts\Activate.ps1
+
+# Para desativar:
+
+desactivate

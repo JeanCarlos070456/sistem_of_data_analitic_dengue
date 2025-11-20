@@ -1,0 +1,24 @@
+# venv
+.venv/
+venv/
+ENV/
+
+# caches Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# VSCode
+.vscode/
+
+# Streamlit
+.streamlit/
+
+# DADOS PESADOS - NÃO VERSIONAR
+data-SINAN/*.dbc
+data-SINAN/*.dbf
+data-SINAN/*.xlsx
+data-INFOSAUDE/*.csv
+
+# Outros
+*.log
